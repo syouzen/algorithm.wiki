@@ -7,7 +7,7 @@
 // 1, 10, 5, 2, 4, 6, 8, 7, 2, 9
 
 for (int i = 0; i < 10; i++) {
-	min = 9999;
+	min = INT_MAX;
 	for (int j = i; j < 10; j++) {
 		if (arr[j] < min) {
 			min = arr[j];
