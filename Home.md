@@ -1,5 +1,6 @@
 ### Sort
 
-1. [selection sort](https://github.com/syouzen/gof/wiki/1.-Abstract-Factory)
-1. [Bubble Sort](https://github.com/syouzen/gof/wiki/2.-Builder)
-1. [Quick sort](https://github.com/syouzen/gof/wiki/3.-Factory-Method)
+1. [selection sort](https://github.com/syouzen/algorithm/wiki/Selection-Sort)
+1. [Bubble Sort](https://github.com/syouzen/algorithm/wiki/Bubble-Sort)
+1. [Insertion Sort](https://github.com/syouzen/algorithm/wiki/Insertion-Sort)
+1. [Quick sort](https://github.com/syouzen/algorithm/wiki/Quick-Sort)
