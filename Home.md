@@ -5,3 +5,5 @@
 1. [Insertion Sort](https://github.com/syouzen/algorithm/wiki/Insertion-Sort)
 1. [Quick sort](https://github.com/syouzen/algorithm/wiki/Quick-Sort)
 1. [Merge sort](https://github.com/syouzen/algorithm/wiki/Merge-Sort)
+1. [Heap sort](https://github.com/syouzen/algorithm/wiki/Heap-Sort)
+1. [Index sort](https://github.com/syouzen/algorithm/wiki/Index-Sort)
