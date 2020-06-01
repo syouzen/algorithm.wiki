@@ -7,3 +7,9 @@
 1. [Merge sort](https://github.com/syouzen/algorithm/wiki/Merge-Sort)
 1. [Heap sort](https://github.com/syouzen/algorithm/wiki/Heap-Sort)
 1. [Index sort](https://github.com/syouzen/algorithm/wiki/Index-Sort)
+
+
+### Search
+
+1. [BFS](https://github.com/syouzen/algorithm/wiki/BFS)
+1. [DFS](https://github.com/syouzen/algorithm/wiki/DFS)
