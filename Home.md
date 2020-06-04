@@ -14,6 +14,6 @@
 1. [BFS](https://github.com/syouzen/algorithm/wiki/BFS)
 1. [DFS](https://github.com/syouzen/algorithm/wiki/DFS)
 1. [Union-Find](https://github.com/syouzen/algorithm/wiki/Union-Find)
-1. [kruskal Algorithm](https://github.com/syouzen/algorithm/wiki/kruskal-Algorithm)
+1. [kruskal Algorithm](https://github.com/syouzen/algorithm/wiki/Kruskal-Algorithm)
 1. [Dikjstra Algorithm](https://github.com/syouzen/algorithm/wiki/Dikjstra-Algorithm)
 1. [Floyd Warshall Algorithm](https://github.com/syouzen/algorithm/wiki/Floyd-Warshall-Algorithm)
