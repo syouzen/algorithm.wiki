@@ -17,3 +17,4 @@
 1. [kruskal Algorithm](https://github.com/syouzen/algorithm/wiki/Kruskal-Algorithm)
 1. [Dikjstra Algorithm](https://github.com/syouzen/algorithm/wiki/Dikjstra-Algorithm)
 1. [Floyd Warshall Algorithm](https://github.com/syouzen/algorithm/wiki/Floyd-Warshall-Algorithm)
+1. [Topology Sort](https://github.com/syouzen/algorithm/wiki/Topology-Sort)
